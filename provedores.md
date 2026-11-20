@@ -1,5 +1,5 @@
 # Provedores com free tier
-> verificado em ago/2026 — números conferidos nas páginas oficiais. Free tier muda todo mês: se o número e a página oficial divergirem, acredite na página.
+> verificado em ago/2026 — números conferidos nas páginas oficiais. A camada gratuita muda todo mês: se o número e a página oficial divergirem, acredite na página.
 
 ## Free permanente (sem cartão)
 
