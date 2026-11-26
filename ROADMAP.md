@@ -34,14 +34,14 @@ v0.1.0 shipped. Rotina: revisão mensal de limites.
 
 - [ ] [strata-local] Avaliar os limites documentados de memória, armazenamento, contexto e omissão de especialistas antes de incluir Strata como opção local; não anunciar viabilidade em notebook de 6 GB. Ref: refs/REFS.md [strata-local].
 
-- [ ] [unsloth-local-models] Catalogar no FreeAI: Unsloth Studio (fine-tuning gratuito no Colab sem código) e viabilidade local de GLM 5.3 Flash X e Ternary Bonsai 2 para hardware acessível. Ref: refs/REFS.md [unsloth-local-models].
+- [ ] [unsloth-local-models] Catalogar no FreeAI: Unsloth Studio (fine-tuning gratuito no Colab sem código) e viabilidade local de GLM 5.3 Flash X e Ternary Bonsai 2 para hardware acessível. Comparar Bonsai 2 9B e 27B na mesma tarefa de programação em uma placa de 6 GB. Medir pico de memória e velocidade com o mesmo contexto. Ver refs/REFS.md [unsloth-local-models] e [bonsai-2].
 
 - [ ] [hob-desktop] Avaliar Hob como assistente desktop local: memória e processamento reais, qualidade em português, trabalho com arquivos e operação sem rede após baixar os modelos; decidir inclusão no FreeAI. Ref: refs/REFS.md [hob-desktop].
 
 
 - [ ] Revisão mensal dos limites: bater o carimbo "verificado em" de cada tabela contra a página oficial
 - [ ] Rastrear o catálogo `:free` do OpenRouter — modelos entram e saem toda semana, a tabela de modelos envelhece rápido
-- [ ] Coluna "degrau pago" nos provedores — o preço do primeiro plano depois do free tier
+- [ ] Coluna "degrau pago" nos provedores — o preço do primeiro plano depois da camada gratuita
 - [ ] Ficha padrão por setup, igual em toda tabela: passo a passo de instalação, quanto e como se usa, precisão/qualidade
       observada, fonte oficial, data da observação — e um ranking por recomendação no topo (INBOX 2026-08-27)
 - [ ] Re-checar "ainda é grátis?" a cada commit, não só no ciclo mensal — o carimbo vira mentira entre uma revisão e outra
@@ -52,4 +52,4 @@ v0.1.0 shipped. Rotina: revisão mensal de limites.
 
 ## Rejected
 
-- Copiar limites de blogs agregadores sem link oficial: número de free tier sem fonte é ruído um mês depois.
+- Copiar limites de blogs agregadores sem link oficial: número da camada gratuita sem fonte é ruído um mês depois.
